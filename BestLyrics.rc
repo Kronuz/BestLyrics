@@ -1,0 +1,346 @@
+// Microsoft Visual C++ generated resource script.
+//
+#include "resource.h"
+
+#define APSTUDIO_READONLY_SYMBOLS
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 2 resource.
+//
+#include "afxres.h"
+
+/////////////////////////////////////////////////////////////////////////////
+#undef APSTUDIO_READONLY_SYMBOLS
+
+/////////////////////////////////////////////////////////////////////////////
+// English (U.S.) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ENU)
+#ifdef _WIN32
+LANGUAGE LANG_ENGLISH, SUBLANG_ENGLISH_US
+#pragma code_page(1252)
+#endif //_WIN32
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Dialog
+//
+
+IDD_DIALOG1 DIALOGEX 0, 0, 306, 287
+STYLE DS_SETFONT | DS_MODALFRAME | DS_FIXEDSYS | DS_CENTER | WS_POPUP | 
+    WS_CAPTION | WS_SYSMENU
+CAPTION "BestLyrics by Kronuz"
+FONT 8, "MS Shell Dlg", 0, 0, 0x1
+BEGIN
+    CTEXT           "BestLyrics's Setup  [CTRL+SHIFT+B]",IDC_STATIC,7,7,292,8
+    CONTROL         "",IDC_TAB1,"SysTabControl32",0x0,7,18,292,243
+    GROUPBOX        "Configuration",IDC_STATICa,17,37,271,104,NOT WS_VISIBLE
+    RTEXT           "Path:",IDC_STATICc,22,102,30,8,NOT WS_VISIBLE
+    CTEXT           "Script",IDC_STATICscr,165,70,107,8,NOT WS_VISIBLE
+    CTEXT           "Language",IDC_STATICd,32,70,107,8,NOT WS_VISIBLE
+    CONTROL         "Enabled Plug-In",IDC_CHECK3,"Button",BS_AUTOCHECKBOX | 
+                    BS_LEFT | NOT WS_VISIBLE | WS_TABSTOP,42,52,97,10
+    CONTROL         "Enable Cache",IDC_CHECK2,"Button",BS_AUTOCHECKBOX | 
+                    BS_LEFT | NOT WS_VISIBLE | WS_TABSTOP,175,52,97,10
+    COMBOBOX        IDC_LANGUAGE,32,80,107,90,CBS_DROPDOWN | CBS_SORT | NOT 
+                    WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_SCRIPT,165,80,107,90,CBS_DROPDOWN | CBS_SORT | NOT 
+                    WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT1,53,100,204,12,ES_AUTOHSCROLL | NOT WS_VISIBLE
+    PUSHBUTTON      "...",IDC_BUTTON_PATH,260,100,12,12,NOT WS_VISIBLE
+    EDITTEXT        IDC_TRANSLATION,25,118,256,16,ES_CENTER | ES_MULTILINE | 
+                    ES_READONLY | NOT WS_VISIBLE | NOT WS_BORDER | NOT 
+                    WS_TABSTOP
+    GROUPBOX        "About BestLyrics",IDC_STATIC2b,17,146,271,108,NOT 
+                    WS_VISIBLE
+    EDITTEXT        IDC_EDIT2,24,158,258,86,ES_MULTILINE | ES_AUTOVSCROLL | 
+                    ES_READONLY | NOT WS_VISIBLE | WS_VSCROLL | NOT 
+                    WS_TABSTOP
+    GROUPBOX        "Server",IDC_STATIC2a,17,37,271,66,NOT WS_VISIBLE
+    RTEXT           "Use port:",IDC_STATIC2c,76,72,52,8,NOT WS_VISIBLE
+    CONTROL         "Use lyrics server (to be able to save and change lyrics",
+                    IDC_CHECK21,"Button",BS_AUTOCHECKBOX | NOT WS_VISIBLE | 
+                    WS_TABSTOP,48,52,206,10
+    EDITTEXT        IDC_EDIT21,140,70,40,12,ES_AUTOHSCROLL | ES_NUMBER | NOT 
+                    WS_VISIBLE
+    GROUPBOX        "Colors",IDC_STATICb,17,108,271,146,NOT WS_VISIBLE
+    RTEXT           "Artist:",IDC_STATICar,21,144,30,8,NOT WS_VISIBLE
+    RTEXT           "Title:",IDC_STATICti,21,159,30,8,NOT WS_VISIBLE
+    RTEXT           "Lyric:",IDC_STATICly,21,174,30,8,NOT WS_VISIBLE
+    RTEXT           "Links:",IDC_STATICli,21,189,30,8,NOT WS_VISIBLE
+    RTEXT           "Background:",IDC_STATICbg,116,203,52,8,NOT WS_VISIBLE
+    RTEXT           "Scrollbar:",IDC_STATICsc,115,218,53,8,NOT WS_VISIBLE
+    CTEXT           "Font",IDC_STATICfo,53,118,78,8,NOT WS_VISIBLE
+    CTEXT           "Size",IDC_STATICsi,136,118,31,8,NOT WS_VISIBLE
+    CTEXT           "Color",IDC_STATICco,172,118,38,8,NOT WS_VISIBLE
+    CTEXT           "Style",IDC_STATICst,222,118,57,8,NOT WS_VISIBLE
+    RTEXT           "Album:",IDC_STATICal,21,129,30,8,NOT WS_VISIBLE
+    COMBOBOX        IDC_ALFONT,52,126,80,100,CBS_DROPDOWN | CBS_SORT | NOT 
+                    WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_ALSIZE,135,126,33,100,CBS_DROPDOWN | NOT WS_VISIBLE | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_BUTTON11,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    172,126,30,12,WS_EX_CLIENTEDGE
+    COMBOBOX        IDC_ALSTYLE,221,126,60,100,CBS_DROPDOWN | NOT WS_VISIBLE | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_ARFONT,52,141,80,100,CBS_DROPDOWN | CBS_SORT | NOT 
+                    WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_ARSIZE,135,141,33,100,CBS_DROPDOWN | NOT WS_VISIBLE | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_BUTTON1,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    203,127,15,10
+    COMBOBOX        IDC_ARSTYLE,221,141,60,100,CBS_DROPDOWN | NOT WS_VISIBLE | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_TIFONT,52,156,80,100,CBS_DROPDOWN | CBS_SORT | NOT 
+                    WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_TISIZE,135,156,33,100,CBS_DROPDOWN | NOT WS_VISIBLE | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_BUTTON12,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    172,141,30,12,WS_EX_CLIENTEDGE
+    COMBOBOX        IDC_TISTYLE,221,156,60,100,CBS_DROPDOWN | NOT WS_VISIBLE | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_LYFONT,52,171,80,100,CBS_DROPDOWN | CBS_SORT | NOT 
+                    WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_LYSIZE,135,171,33,100,CBS_DROPDOWN | NOT WS_VISIBLE | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_BUTTON13,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    172,156,30,12,WS_EX_CLIENTEDGE
+    COMBOBOX        IDC_LYSTYLE,221,171,60,100,CBS_DROPDOWN | NOT WS_VISIBLE | 
+                    WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_LIFONT,52,186,80,100,CBS_DROPDOWN | CBS_SORT | NOT 
+                    WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    COMBOBOX        IDC_LISIZE,135,186,33,100,CBS_DROPDOWN | NOT WS_VISIBLE | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_BUTTON14,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    172,171,30,12,WS_EX_CLIENTEDGE
+    COMBOBOX        IDC_LISTYLE,221,186,60,100,CBS_DROPDOWN | NOT WS_VISIBLE | 
+                    WS_VSCROLL | WS_TABSTOP
+    CONTROL         "",IDC_BUTTON15,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    172,186,30,12,WS_EX_CLIENTEDGE
+    CONTROL         "",IDC_BUTTON16,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    172,201,30,12,WS_EX_CLIENTEDGE
+    CONTROL         "",IDC_BUTTON17,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    172,216,30,12,WS_EX_CLIENTEDGE
+    PUSHBUTTON      "Default values",IDC_DEFAULT,180,235,100,14,NOT 
+                    WS_VISIBLE
+    CONTROL         "",IDC_BUTTON2,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    203,142,15,10
+    CONTROL         "",IDC_BUTTON3,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    203,157,15,10
+    CONTROL         "",IDC_BUTTON4,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    203,172,15,10
+    CONTROL         "",IDC_BUTTON5,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    203,187,15,10
+    CONTROL         "",IDC_BUTTON6,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    203,202,15,10
+    CONTROL         "",IDC_BUTTON7,"Button",BS_OWNERDRAW | NOT WS_VISIBLE,
+                    203,217,15,10
+    EDITTEXT        IDC_ALCOLOR,171,126,45,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    EDITTEXT        IDC_ARCOLOR,171,141,45,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    EDITTEXT        IDC_TICOLOR,171,156,45,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    EDITTEXT        IDC_LYCOLOR,171,171,45,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    EDITTEXT        IDC_LICOLOR,171,186,45,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    EDITTEXT        IDC_BGCOLOR,170,201,46,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    EDITTEXT        IDC_SCCOLOR,170,216,46,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    CTEXT           "If you create a new language module or a new script, please send it to kronuz@hotmail.com to receive your certified version!\nHelp BestLyrics to be better, thank you.\n(All submitted modules and scripts become sole property of the community)",
+                    IDC_STATIC_LAN8,28,219,252,35,NOT WS_VISIBLE
+    GROUPBOX        "Languages",IDC_STATIC_LAN1,17,37,271,217,NOT WS_VISIBLE
+    LTEXT           "Version:",IDC_STATIC_LAN9,62,149,26,8,NOT WS_VISIBLE
+    LTEXT           "Language:",IDC_STATIC_LAN2,53,87,35,8,NOT WS_VISIBLE
+    LTEXT           "Translated by:",IDC_STATIC_LAN3,42,107,46,8,NOT 
+                    WS_VISIBLE
+    LTEXT           "Translator URL:",IDC_STATIC_LAN4,37,121,51,8,NOT 
+                    WS_VISIBLE
+    LTEXT           "Translator email:",IDC_STATIC_LAN5,36,135,52,8,NOT 
+                    WS_VISIBLE
+    LTEXT           "Translate this:",IDC_STATIC_LAN6,23,158,45,8,NOT 
+                    WS_VISIBLE
+    LTEXT           "Into this:",IDC_STATIC_LAN7,26,180,28,8,NOT WS_VISIBLE
+    COMBOBOX        IDC_COMBO_LAN1,91,85,97,64,CBS_DROPDOWN | CBS_SORT | NOT 
+                    WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Load",IDC_BUTTON_LAN1,192,85,22,12,NOT WS_VISIBLE
+    EDITTEXT        IDC_EDIT_LAN1,91,104,130,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    EDITTEXT        IDC_EDIT_LAN2,91,118,178,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    EDITTEXT        IDC_EDIT_LAN3,91,132,156,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    EDITTEXT        IDC_EDIT_LAN5,91,146,90,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    COMBOBOX        IDC_COMBO_LAN2,34,167,220,92,CBS_DROPDOWN | CBS_SORT | 
+                    NOT WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    EDITTEXT        IDC_EDIT_LAN4,34,189,209,12,ES_AUTOHSCROLL | NOT 
+                    WS_VISIBLE
+    PUSHBUTTON      "Add",IDC_BUTTON_LAN3,257,167,20,12,NOT WS_VISIBLE
+    PUSHBUTTON      "Save",IDC_BUTTON_LAN2,39,206,225,12,NOT WS_VISIBLE
+    EDITTEXT        IDC_EDIT_LAN6,25,48,255,33,ES_MULTILINE | ES_AUTOVSCROLL | 
+                    ES_READONLY | NOT WS_VISIBLE | NOT WS_BORDER | NOT 
+                    WS_TABSTOP
+    GROUPBOX        "Scripts",IDC_STATIC_SCR1,17,37,271,217,NOT WS_VISIBLE
+    RTEXT           "Script:",IDC_STATIC_SCR2,24,126,23,8,NOT WS_VISIBLE
+    EDITTEXT        IDC_EDIT_SCR1,25,139,255,79,ES_MULTILINE | 
+                    ES_AUTOVSCROLL | NOT WS_VISIBLE | WS_VSCROLL | 
+                    WS_HSCROLL | NOT WS_TABSTOP
+    EDITTEXT        IDC_EDIT_SCR2,25,48,255,70,ES_MULTILINE | ES_AUTOVSCROLL | 
+                    ES_READONLY | NOT WS_VISIBLE | NOT WS_BORDER | NOT 
+                    WS_TABSTOP
+    COMBOBOX        IDC_COMBO_SCR1,49,123,146,78,CBS_DROPDOWN | CBS_SORT | 
+                    NOT WS_VISIBLE | WS_VSCROLL | WS_TABSTOP
+    PUSHBUTTON      "Extract source",IDC_BUTTON_SCR1,197,123,52,13,NOT 
+                    WS_VISIBLE
+    PUSHBUTTON      "Log",IDC_BUTTON_SCR2,251,123,26,13,NOT WS_VISIBLE
+    PUSHBUTTON      "",IDC_ENCRYPT,16,250,6,6,NOT WS_VISIBLE | NOT 
+                    WS_TABSTOP
+    EDITTEXT        IDC_EDIT_ACK,20,40,265,210,ES_MULTILINE | ES_AUTOVSCROLL | 
+                    ES_READONLY | NOT WS_VISIBLE | NOT WS_BORDER | NOT 
+                    WS_TABSTOP
+    DEFPUSHBUTTON   "OK",IDOK,15,266,75,14
+    PUSHBUTTON      "Apply",IDAPPLY,115,266,75,14
+    PUSHBUTTON      "Close",IDCANCEL,215,266,75,14
+END
+
+IDD_DIALOG2 DIALOG  0, 0, 67, 56
+STYLE DS_SETFONT | WS_POPUP
+FONT 8, "MS Shell Dlg"
+BEGIN
+END
+
+IDD_DIALOG3 DIALOG  0, 0, 224, 42
+STYLE DS_SETFONT | DS_MODALFRAME | DS_CENTER | WS_POPUP | WS_VISIBLE | 
+    WS_CAPTION | WS_SYSMENU
+CAPTION "Color Preview"
+FONT 8, "MS Shell Dlg"
+BEGIN
+    CTEXT           "",IDC_STATIC1,148,7,69,12,SS_SUNKEN
+    CTEXT           "",IDC_STATIC2,148,23,69,12,SS_SUNKEN
+    CTEXT           "Selected",IDC_STATICsel,7,7,58,12,SS_SUNKEN
+    CTEXT           "Peek",IDC_STATICpee,7,23,58,12,SS_SUNKEN
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// DESIGNINFO
+//
+
+#ifdef APSTUDIO_INVOKED
+GUIDELINES DESIGNINFO 
+BEGIN
+    IDD_DIALOG1, DIALOG
+    BEGIN
+        LEFTMARGIN, 7
+        RIGHTMARGIN, 299
+        TOPMARGIN, 7
+        BOTTOMMARGIN, 280
+    END
+END
+#endif    // APSTUDIO_INVOKED
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Version
+//
+
+VS_VERSION_INFO VERSIONINFO
+ FILEVERSION 2,8,1,0
+ PRODUCTVERSION 2,8,1,0
+ FILEFLAGSMASK 0x17L
+#ifdef _DEBUG
+ FILEFLAGS 0x3L
+#else
+ FILEFLAGS 0x2L
+#endif
+ FILEOS 0x4L
+ FILETYPE 0x2L
+ FILESUBTYPE 0x0L
+BEGIN
+    BLOCK "StringFileInfo"
+    BEGIN
+        BLOCK "000004b0"
+        BEGIN
+            VALUE "Comments", "BestLyrics is a Winamp Plugin to automaticaly search lyrics on the internet and keep them offline for later viewing. BestLyrics is not part of the original distribution of Winamp."
+            VALUE "CompanyName", "Kronuz Software"
+            VALUE "FileDescription", "BestLyrics Plugin"
+            VALUE "FileVersion", "2.8.1"
+            VALUE "InternalName", "BestLyrics"
+            VALUE "LegalCopyright", "Copyright © 2001-2006 Kronuz. All rights reserved."
+            VALUE "LegalTrademarks", "BestLyrics, the BestLyrics logo and other BestLyrics trademarks, service marks, and product and service names are trademarks of Kronuz. All other names and designs may be trademarks of their respective owners."
+            VALUE "OriginalFilename", "gen_bestlyrics.dll"
+            VALUE "ProductName", "BestLyrics, Winamp Plugin"
+            VALUE "ProductVersion", "2.8"
+        END
+    END
+    BLOCK "VarFileInfo"
+    BEGIN
+        VALUE "Translation", 0x0, 1200
+    END
+END
+
+
+/////////////////////////////////////////////////////////////////////////////
+//
+// Bitmap
+//
+
+IDB_CAMARA              BITMAP                  "camara.bmp"
+#endif    // English (U.S.) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+/////////////////////////////////////////////////////////////////////////////
+// Spanish (Mexican) resources
+
+#if !defined(AFX_RESOURCE_DLL) || defined(AFX_TARG_ESM)
+#ifdef _WIN32
+LANGUAGE LANG_SPANISH, SUBLANG_SPANISH_MEXICAN
+#pragma code_page(1252)
+#endif //_WIN32
+
+#ifdef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// TEXTINCLUDE
+//
+
+1 TEXTINCLUDE 
+BEGIN
+    "resource.h\0"
+END
+
+2 TEXTINCLUDE 
+BEGIN
+    "#include ""afxres.h""\r\n"
+    "\0"
+END
+
+3 TEXTINCLUDE 
+BEGIN
+    "\r\n"
+    "\0"
+END
+
+#endif    // APSTUDIO_INVOKED
+
+#endif    // Spanish (Mexican) resources
+/////////////////////////////////////////////////////////////////////////////
+
+
+
+#ifndef APSTUDIO_INVOKED
+/////////////////////////////////////////////////////////////////////////////
+//
+// Generated from the TEXTINCLUDE 3 resource.
+//
+
+
+/////////////////////////////////////////////////////////////////////////////
+#endif    // not APSTUDIO_INVOKED
+

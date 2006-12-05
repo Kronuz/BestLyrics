@@ -1,0 +1,3 @@
+host1.mshome.net:8000
+host2.mshome.net:8000
+host3.mshome.net:8000

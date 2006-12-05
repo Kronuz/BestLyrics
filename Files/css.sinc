@@ -1,0 +1,72 @@
+a {
+	font-family: #_cssLinkFont#, verdana, arial, helvetica, sans-serif;
+	color: #_cssLinkColor#;
+	text-transform: #_cssLinkStyle#;
+	font-size: #_cssLinkSize#;
+}
+a.over:link, a.over:visited {
+	text-decoration: none;
+}
+a.over:hover {
+	text-decoration: underline;
+}
+.album {
+	font-family: #_cssAlbumFont#, verdana, arial, helvetica, sans-serif;
+	color: #_cssAlbumColor#;
+	text-transform: #_cssAlbumStyle#;
+	font-size: #_cssAlbumSize#;
+}
+.artist {
+	font-family: #_cssArtistFont#, verdana, arial, helvetica, sans-serif;
+	color: #_cssArtistColor#;
+	text-transform: #_cssArtistStyle#;
+	font-size: #_cssArtistSize#;
+}
+.title {
+	font-family: #_cssTitleFont#, verdana, arial, helvetica, sans-serif;
+	color: #_cssTitleColor#;
+	text-transform: #_cssTitleStyle#;
+	font-size: #_cssTitleSize#;
+}
+.lyrics {
+	font-family: #_cssLyricsFont#, verdana, arial, helvetica, sans-serif;
+	color: #_cssLyricsColor#;
+	text-transform: #_cssLyricsStyle#;
+	font-size: #_cssLyricsSize#;
+}
+.bestlyrics {
+	font-family: #_cssBestLyricsFont#, verdana, arial, helvetica, sans-serif;
+	color: #_cssBestLyricsColor#;
+	text-transform: #_cssBestLyricsStyle#;
+	font-size: #_cssBestLyricsSize#;
+}
+input {
+	font-family: #_cssInputFont#, verdana, arial, helvetica, sans-serif;
+	color: #_cssInputColor#;
+	background: #_cssControlBackground#;
+	text-transform: #_cssInputStyle#;
+	font-size: #_cssInputSize#;
+	border: 1 solid #_cssControlColor#;
+}
+textarea {
+	font-family: #_cssTextareaFont#, verdana, arial, helvetica, sans-serif;
+	color: #_cssTextareaColor#;
+	background: #_cssControlBackground#;
+	text-transform: #_cssTextareaStyle#;
+	font-size: #_cssTextareaSize#;
+	border: 1 solid #_cssControlColor#;
+}
+body {
+	color: #_cssColor#;
+	background: #_cssBackground#;
+	scrollbar-face-color: #_cssScrollFace#;
+	scrollbar-highlight-color: #_cssScrollHighlight#;
+	scrollbar-shadow-color: #_cssScrollShadow#;
+	scrollbar-3dlight-color: #_cssScroll3Dlight#;
+	scrollbar-arrow-color: #_cssScrollArrow#;
+	scrollbar-track-color: #_cssScrollTrack#;
+	scrollbar-darkshadow-color: #_cssScrollDarkshadow#;
+}
+img {
+	filter: Glow(color='#CCCCCC', strength=5)
+}

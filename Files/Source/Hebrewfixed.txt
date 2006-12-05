@@ -1,0 +1,83 @@
+English module by Kronuz => "English.mod"
+
+[Options]
+Hebrew = English
+Hebrew module by Roy Glaser www.kokos.up.co.il = English module by Kronuz.
+http://www.kokos.up.co.il = http://www.kickme.to/BestLyrics/
+<email removed> = <email removed>
+version 1.0 = גירסה 1.0
+
+[Base URL]
+http://www.purelyrics.com/plugin/en/ = http://www.purelyrics.com/plugin/en/
+
+[Web Pages generator]
+Lyric successfully removed from cache! = התוכנה נמחקה מהתיקייה
+Enhanced by = Enhanced by
+No Internet connection available! = אינטרנט לא מחובר
+Performing search... = מבצע חיפוש
+Search lyrics on the Internet and keep them offline! = מחפש מילים של שירים באינטרנט ושומר אותם בהפעלה ללא חיבור
+based on PureLYRICS and using www.purelyrics.com database = משתמש במאגר של האתר
+
+[Configuration]
+Basic configuration = הגדרות בסיסיות
+Advanced configuration = הגדרות מתקדמות
+Enabled Plug-In = השתמש בפלאג אין 
+Use user-uploaded lyrics = השתמש במידע המעודכן של שירים למשתמש
+Enable Cache = השתמש במאגר
+Path: = סיפרייה
+Language = שפה
+Default values = ערכים קבועים מראש
+Font = פונט
+Size = גודל
+Type = סוג
+Color = צבע
+Style = סגנון
+Album = אלבום
+Artist: = מבצע
+Title: = שם
+Lyric: = מילות שיר
+Links: = קישורים
+Background: = רקע
+Scrollbar = תפריט מתגלגל
+Ok = אישור
+Cancel = ביטול
+Apply = להרשם
+Close = סגור
+
+Color Preview = הצג צבע מראש
+Selected = נבחר
+Peek = בחר
+
+Banner filtering = סינון באנרים
+Load lyric from Internet = הורד מילים מהאינטרנט
+Delete lyric from cache = מחק מילים מתיקייה
+
+[In setup] (to send to pureLYRICS)
+This will install pureLYRICS WinAmp Plugin on Your computer = זה יתקין את החיבור לווינאמפ שירים בלבד על המחשב שלך!
+
+[In plugin file] (to send to pureLYRICS)
+Disable user entered lyrics = בטל מילים שנרשמו על ידי המשתמש
+Disable plugin = בטל פלאג אין
+Performing search = מבצע חיפוש
+
+[In server-side] (to send to pureLYRICS)
+Winamp title = שם ווינאמפ
+Song title = שם שיר
+Artist = מבצע
+Album = אלבום
+Lyrics = מילים
+
+Submit lyrics = שלח מילות שיר
+Submit corrections = אשר תיקונים
+All required fields not filled = לא כל השדות מולאו
+Back = חזור
+
+Thank You for submitting correction = תודה ששלחת את התיקון
+Suggestion will be reviewed and, if approved, lyrics corrected = אנו נסתכל על ההצעה ואם תאושר מילים יתוקנו
+The window closes itself in 5 seconds = החלון יסגר תוך חמש שניות
+Thank You for submitting lyrics = תודה ששלחת שיר
+The window closes itself in 2 seconds = החלון יסגר תוך 2 שניות
+
+Sorry, no match found for = סליחה, לא נמצאו מילות שיר מתאימות
+Add lyrics for that song Yourself = הוסף מילים לשיר זה לבד
+Suggest lyrics correction = הצע תיקון מילות שיר

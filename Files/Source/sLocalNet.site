@@ -1,0 +1,111 @@
+
+
+/*****************************************************************************
+*                                                                            *
+*  BestLyrics™ by Kronuz. Site Script File                                   *
+*  Copyright © 2001-2005 by Kronuz.                                          *
+*                                                                            *
+*  This Script belongs to BestLyrics™ distribution 2.7                       *
+*                                                                            *
+*  This software is provided 'as-is', without any express or implied         *
+*  warranty.  In no event will the author be held liable for any damages     *
+*  arising from the use of this software.                                    *
+*                                                                            *
+*  kronuz@hotmail.com                                                        *
+*                                                                            *
+*                                                                            *
+* PLEASE DO NOT MODIFY ANYTHING BELOW THIS LINE, FAILURE TO DO SO MIGHT LEAD *
+* TO UNEXPECTED AND  UNPREDICTABLE  BEHAVIOR OF BESTLYRICS. THE AUTHOR  WILL *
+* NOT BE RESPONSABLE FOR ANY DAMAGES ARISING FROM THE USE OF BESTLYRICS WITH *
+* THIS FILE MODIFIED OR UNMODIFIED BY ANYONE.                                *
+*                                                                            *
+*****************************************************************************/
+
+
+
+
+if(#_pantalla# == @MSG_ABOUT) {
+	if(!#_certified#) #certified# = "(not certified!) ";
+	#return# << About LocalNet.site:
+LocalNet.site script v2.7.0 by Kronuz #certified#for:
+#_appname# #_version# (build: #_build#) by Kronuz (Germán Méndez Bravo).
+Copyright © 2001-2005 Kronuz. All rights reserved.
+
+This script, created by Kronuz, is intended to search in a local network for a song's lyrics.
+If the lyric is found, the script saves it and returns.
+	;
+	return(#return#);
+}
+	
+print("\n[init localnet]\n");
+
+#hosts# = open(#_cachedir#."hosts.txt");
+
+#hosts# = replace(#hosts#, "\n",",", all?);
+#hosts# = replace(#hosts#, "\r","", all?);
+#hosts# = replace(#hosts#, "\t","", all?);
+#hosts# = replace(#hosts#, " ","", all?);
+#hosts# .= ",EOH";
+
+#hosts# = replace(#hosts#, ",,",",", recursive?);
+
+search(#hosts#, "#host#,#hosts#", 1?);
+
+/* BUG detected on scripts having the next structure:
+	if(x) A;
+	while(y) B;
+	B does not execute, and causes an error.
+   Workaround: Use an if with an else or add a ';' after the if:
+	if(x) A;;
+	while(y) B;
+   This bug seems to be present with this combination only;
+   no other mixture using ifs or whiles seems to produce it.
+*/
+if(!#host#) {
+	print("No hosts found, define you local network's hosts in the file 'hosts.txt'\n");
+} else {
+	while(true) {
+		if(#host#) {
+			#url# = "http://".#host#."/search?lyrics=artist=".urlencode(#ascii_artist#).
+				"&search_album=".urlencode(#ascii_album#).
+				"&search_title=".urlencode(#ascii_title#);
+			print("GET: ".#url#."\n");
+			#result# = get(#url#); 
+		
+			if(#result# != "") print("Local site '".#host#."' returned:\n".#result#."\n"); 
+			else print("Local site '".#host#."' returned:\nNothing! (local server must be down, try latter)\n"); 
+			if(#result# != "No match found, Sorry!" && #result#) {
+				#result# = replace(#result#,"\r","", all?);
+			
+				search(#result#, "#head#\n\n#lyrics#", 1);
+				if(!search(#head#, "#artist#\n#title#\n#album#", 1?))
+		  			search(#head#, "#artist#\n#title#", 1);
+			
+				#artist# = trim(#artist#);
+				#title# = trim(#title#);
+				#album# = trim(#album#);
+				#lyrics# = trim(#lyrics#);
+			
+				#Afuzzy# = fuzzycmp(#artist#, #_artist#);
+				#Tfuzzy# = fuzzycmp(#title#, #_title#);
+				if(#lyrics# && #Afuzzy# >= .30 && #Tfuzzy# >= .30) { // just to make sure the lyrics are the correct ones
+					#artist#.="\n";
+					#title#.="\n";
+					if(#album#) #album#.="\n";
+				
+					#result# = #artist#.#title#.#album#."\n".#lyrics#;
+					save(#_lyrics_filename#, #result#);
+				
+					#time# = clock() - #time#;
+					print("\nDone! (".time().")\n");
+					print("(It took ".#time#." milliseconds to complete)\n");
+					print("[end localnet]\n");
+					exit();
+				}
+			}
+			print("\n");
+		}
+		if(!search(#hosts#, "#host#,#hosts#", 1?)) break;
+	}
+}
+print("[end localnet]\n\n");

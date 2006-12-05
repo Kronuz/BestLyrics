@@ -1,0 +1,126 @@
+//{{NO_DEPENDENCIES}}
+// Microsoft Visual C++ generated include file.
+// Used by BestLyrics.rc
+//
+#define IDAPPLY                         4
+#define IDD_DIALOG1                     101
+#define IDD_DIALOG2                     102
+#define IDD_DIALOG3                     103
+#define IDB_CAMARA                      104
+#define IDC_ENCRYPT                     1000
+#define IDC_TAB1                        1001
+#define DLG_BASIC                       1100
+#define IDC_EDIT1                       1100
+#define IDC_CHECK2                      1101
+#define IDC_CHECK3                      1102
+#define IDC_STATICc                     1103
+#define IDC_STATICscr                   1104
+#define IDC_SCRIPT                      1105
+#define IDC_STATICd                     1106
+#define IDC_LANGUAGE                    1107
+#define IDC_TRANSLATION                 1108
+#define IDC_STATICa                     1109
+#define IDC_BUTTON_PATH					1110
+#define DLG_ABOUT                       1200
+#define IDC_STATIC2b                    1200
+#define IDC_EDIT2                       1201
+#define IDC_ARCOLOR                     1300
+#define IDC_TICOLOR                     1301
+#define IDC_ALCOLOR                     1302
+#define IDC_LYCOLOR                     1303
+#define IDC_LICOLOR                     1304
+#define IDC_BGCOLOR                     1305
+#define IDC_SCCOLOR                     1306
+#define DLG_COLOR                       1400
+#define IDC_ARFONT                      1400
+#define IDC_ARSIZE                      1401
+#define IDC_ARSTYLE                     1402
+#define IDC_TIFONT                      1403
+#define IDC_TISIZE                      1404
+#define IDC_TISTYLE                     1405
+#define IDC_ALFONT                      1406
+#define IDC_ALSIZE                      1407
+#define IDC_ALSTYLE                     1408
+#define IDC_LYFONT                      1409
+#define IDC_LYSIZE                      1410
+#define IDC_LYSTYLE                     1411
+#define IDC_LIFONT                      1412
+#define IDC_LISIZE                      1413
+#define IDC_LISTYLE                     1414
+#define IDC_BUTTON1                     1415
+#define IDC_BUTTON2                     1416
+#define IDC_DEFAULT                     1417
+#define IDC_BUTTON11                    1418
+#define IDC_BUTTON12                    1419
+#define IDC_BUTTON3                     1420
+#define IDC_BUTTON4                     1421
+#define IDC_STATIC1                     1422
+#define IDC_BUTTON5                     1423
+#define IDC_STATIC2                     1424
+#define IDC_BUTTON6                     1425
+#define IDC_BUTTON7                     1426
+#define IDC_BUTTON13                    1427
+#define IDC_BUTTON14                    1428
+#define IDC_BUTTON15                    1429
+#define IDC_BUTTON16                    1430
+#define IDC_BUTTON17                    1431
+#define IDC_STATICar                    1432
+#define IDC_STATICti                    1433
+#define IDC_STATICal                    1434
+#define IDC_STATICly                    1435
+#define IDC_STATICli                    1436
+#define IDC_STATICbg                    1437
+#define IDC_STATICsc                    1438
+#define IDC_STATICfo                    1439
+#define IDC_STATICsi                    1440
+#define IDC_STATICco                    1441
+#define IDC_STATICst                    1442
+#define IDC_STATICb                     1443
+#define IDC_STATICsel                   1444
+#define IDC_STATICpee                   1445
+#define DLG_SERVER                      1500
+#define IDC_CHECK21                     1500
+#define IDC_STATIC2a                    1501
+#define IDC_EDIT21                      1502
+#define IDC_STATIC2c                    1503
+#define DLG_LANGUAGES                   1600
+#define IDC_EDIT_LAN1                   1600
+#define IDC_EDIT_LAN2                   1601
+#define IDC_EDIT_LAN3                   1602
+#define IDC_EDIT_LAN4                   1603
+#define IDC_EDIT_LAN5                   1604
+#define IDC_EDIT_LAN6                   1605
+#define IDC_COMBO_LAN1                  1606
+#define IDC_COMBO_LAN2                  1607
+#define IDC_BUTTON_LAN1                 1608
+#define IDC_BUTTON_LAN2                 1609
+#define IDC_BUTTON_LAN3                 1610
+#define IDC_STATIC_LAN1                 1611
+#define IDC_STATIC_LAN2                 1612
+#define IDC_STATIC_LAN3                 1613
+#define IDC_STATIC_LAN4                 1614
+#define IDC_STATIC_LAN5                 1615
+#define IDC_STATIC_LAN6                 1616
+#define IDC_STATIC_LAN7                 1617
+#define IDC_STATIC_LAN9                 1618
+#define DLG_SCRIPTS                     1700
+#define IDC_STATIC_SCR1                 1700
+#define IDC_STATIC_SCR2                 1701
+#define IDC_EDIT_SCR1                   1702
+#define IDC_EDIT_SCR2                   1703
+#define IDC_COMBO_SCR1                  1704
+#define IDC_BUTTON_SCR1                 1705
+#define IDC_BUTTON_SCR2                 1706
+#define IDC_STATIC_LAN8                 1800
+#define IDC_EDIT_ACK					1900
+
+// Next default values for new objects
+// 
+#ifdef APSTUDIO_INVOKED
+#ifndef APSTUDIO_READONLY_SYMBOLS
+#define _APS_NEXT_RESOURCE_VALUE        106
+#define _APS_NEXT_COMMAND_VALUE         40001
+#define _APS_NEXT_CONTROL_VALUE         1800
+#define _APS_NEXT_SYMED_VALUE           101
+#endif
+#endif

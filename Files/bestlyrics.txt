@@ -1,0 +1,193 @@
+  ***************************************************************************
+  *                             get more at...                              *
+  *                       http://BestLyrics.sf.net/                         *
+  ***************************************************************************
+
+BestLyrics Winamp Plug-In v2.7 by Kronuz. (kronuz@hotmail.com)
+------------------------------------------------------------------------------
+
+                    HELP WANTED TO TRANSLATE BESTLYRICS
+                   -------------------------------------
+
+  If you want to help translating BestLyrics, please translate the plain 
+  text file 'English.txt' installed with BestLyrics on the cache directory
+  and send it to kronuz@hotmail.com.  The part you need to translate  
+  is the one next to the '=' (equal) symbol.
+
+  Thanks for your support.
+
+------------------------------------------------------------------------------
+DESCRIPTION
+
+This program downloads Lyrics from the internet using www.purelyrics.com database
+end keeps them on your computer for offline use and/or fast access.
+
+BestLyrics it's an Enhanced version of pureLYRICS that implements a better
+patern search and lots of features.
+Now it lets you choose sizes, fonts, colors, and Capitalize, UPPERCASE or 
+lowercase the lyrics and select the language!!
+
+INSTALL NOTES:
+
+for Winamp 5.x:
+	1. Install the plug-in
+	2. Activate Internet connection:
+		Options -> Preferences (Ctrl+P)
+			On the General Preferences page 
+			Select your correct Internet connection type.
+	3. Restart Winamp
+	4. Activate the minibrowser (in the Media Library) (Alt+L)
+
+for Winamp 2.x: 
+	(Winamp 2.4+ needed)
+	1. Install the plug-in
+	2. Activate Internet connection:
+	   Options -> Preferences -> Setup
+           On internet settings set Using Internet connection
+	3. Restart Winamp
+	4. Activate Winamp Minibrowser (Alt+T)
+
+You can configure the BestLyrics plug-in using Ctrl+Shit+B or directly pressing the configuration
+button in the Winamp General Purpose Plug-ins Preferences (Ctrl+P)
+
+If you feel a sudden urge to make me happy you can 
+make a donaion through PayPal to: kronuz@hotmail.com
+
+------------------------------------------------------------------------------
+F.A.Q.
+Q. Is Winamp 3.x supported?
+A. No, BestLyrics only works with Winamp 2.x and Winamp 5.x. Winamp 3.x will never be supported.
+
+Q. When will the next release of Bestlyrics be out?
+A. Who knows. Maybe tomorrow, maybe never. Help the developer by donating some money. :P
+
+Q. How can I contact the developer?
+A. Use this email: kronuz@hotmail.com, and use the word BestLyrics somewhere in the subject.
+
+Q. The plug-in shows, but it doesn't find an Internet connection.
+A. 	1) Activate a different Internet connection type at the Winamp preferences.
+	2) Make sure you are not under a firewall that's preventing 
+	   Winamp or BestLyrics from accessing the Internet.
+	3) If you are behind a proxy you need to configure Winamp for your proxy,
+	   refer to the Winamp documentation.
+	   
+Q. The plug-in doesn't show up at all.
+A.	1) Check that you activated the minibrowser window. The lyrics and the plug-in work
+	   there, and you must have it enabled. (Alt+L)
+	2) Go to the BestLyrics configuration window and enable the plug-in. (Ctrl+Shift+B)
+
+Q. BestLyrics doesn't find any lyrics at all.
+A.	1) Try using other server script in the BestLyrics Basic configuration window (Ctrl+Shift+B)
+       Lyrics-World.de has a pretty good variety of lyrics, but you can also try Pure Lyrics'.
+	2) Try upgrading BestLyrics or get new server scripts.
+	3) Check the script's log on the BestLyrics Script configuration window to help you 
+	   figure out what went wrong.
+	4) Extract the source of a server script and build your own from it.
+
+Q. BestLyrics always gets the lyrics from the Internet, it never saves the lyrics on my disk.
+A.	1) Go to the BestLyrics Basic configuration window and enable the BestLyrics cache. Ctrl+Shift+B)
+	2) In the BestLyrics Basic configuration window, check the path to BestLyrics' files 
+	   and verify that you have write access to it.
+
+------------------------------------------------------------------------------
+WHAT'S NEW
+
+Version 2.7
+  + Improved the lyrics HTTP server.
+  + Improved support under Winamp 5.x
+  - Fixed a bug that prevented the album and correct artist or
+    title to be shown at lyrics edition time.
+  - Fixed some bugs in the lyrics servers scripts.
+  - Lyrics-World now no longer gets german version of the lyrics.
+  - Fixed a bug with URL encode/decode routines.
+  - Fixed a bug that affected some artists/albums/titles with 
+    uncommon characters at the edition or submission of the lyrics.
+
+Version 2.6b4
+  + Added support for LocalNet search (The old script resulted in slower
+    searches some times)
+  + Improved search engine (now it consistently excludes text inside 
+    parenthesis in the songs' titles; i.e. '(live)' or '(unplugged)')
+  + Updated the support for pureLYRICS' server on the script.
+  - Corrected an small bug while updating the database from version 2.5
+    to v2.6 (All files should now close fine; thanks Raik)
+  - Hopefully corrected the infamous "No Internet connection available!" message
+    while performing a search.
+  - Fixed some minor bugs within the main script module.
+  - Fixed some minor bugs on the LocalNet.sinc script module.
+  * Detected two bugs in the scripting language (working to correct them)
+
+Version 2.6b3
+  - Corrected some minor security bugs
+
+Version 2.6b2 (Not released)
+  - Corrected some scripting bugs.
+    
+Version 2.6b
+  + Everything (Almost entirely rewriten)
+  + Added support for scripts. (Complete new system to search for lyrics).
+  + Now you can easily change, edit, or add lyrics.
+  - Corrected many bugs
+
+Version 2.5b
+  + New languages supported, now it icludes: English, Spanish, French, Swedish
+    Icelandic, Polish, Dutch, Euskara, Portuguese, Hebrew, Italian, Russian and German.
+  + Changed the way special characteres are encoded.
+  + Added support to a new Lyrics database (http://Lyrics-World.de) +120,000 lyrics!
+    You can choose from pureLYRICS and Lyrics-World on the configuration screen.
+
+Version 2.4
+  + New languages supported, now it icludes: English, Spanish, French, Swedish
+    Icelandic, Polish, Dutch, Euskara, Portuguese, Hebrew and Italian.
+  + Added support to those changes made by PureLYRICS so this plug-in wouldn't work.
+    Now it works again!!
+
+Version 2.3b
+  + New languages supported, now it icludes: English, Spanish, French, Swedish
+    Icelandic, Polish, Dutch, Euskara, Portuguese and Hebrew.
+  + Different search engine. It still looks on purelyric's database.
+    This definitely makes this plug-in better than pureLYRIC's one!!
+
+Version 2.2b
+  + Added banner proxy support!
+  - Fixed some minor bugs
+
+Version 2.11
+  + Added banner filtering!
+  + Language module added, now it icludes: English, Spanish, French and Swedish
+
+Version 2.1
+  + Cosmetic improvements
+  + Now it is possible to peek any color from the screen in configuration to
+    choose a color (little camera button)
+  + Added support for language modules included: English, Spanish
+
+Version 2.0
+  + Corrected the way BestLyrics handles some special characters 
+    such as European accents, etc.
+
+Version 2.0b
+  + Added lots of new features, including font, size and colors selection
+    also added the way to stop Capitalizing each word on the lyrics
+    (Features added to the configuration dialog of the plug-in)
+
+Version 1.31b
+  + Changed the way BestLyrics treats '&' now it sends '+'
+  - Fixed a small issue causing the re-search of the 'song+[pause]' when pausing
+
+Version 1.3
+  - Fixed a bug on the popup menu changing the items on other menus
+
+Version 1.2
+  + Added a list to avoid cache pages containing strings on the .ini file ( noCache0...4 )
+  + It now uses SuperPiMP's installation
+  + Added delete from cache on popup menu
+  - Garbage saved on cache bug, fixed!
+  - Minor bugfixes
+
+Version 1.1
+  - Lots of bugfixes and refinements
+
+Version 1.0
+  + First release!
+

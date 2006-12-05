@@ -1,0 +1,29 @@
+Kronuz,
+
+May I suggest a change in the Swedish translation that makes it easier
+to understand the meaning? Maybe for next release of PureLyrics...
+
+Section:
+[Web Pages generator]
+Enhanced by = Med utökad funktion av
+(This makes the meaning more distinct.)
+
+Section:
+[In server-side] (to send to pureLYRICS)
+Winamp title = Titel i Winamp
+(the pureLyrics Swedish translation is "Rubrik i Winamp" but that is not
+the best translation. When talking about music we use "Titel" rather
+then "Rubrik" in Sweden).
+
+One more thing I noticed:
+The different Styles in the config window are not translated. If you
+would like to translate them you could use the following "dictionary":
+
+None = "Ingen formatering" (Shorter but not so distinct: "Inget")
+Capitalize = "Inledande Versal"
+UPPERCASE = "VERSALER"
+lowercase = "gemener"
+
+Take Care!
+Zolin
+

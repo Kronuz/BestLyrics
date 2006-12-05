@@ -1,0 +1,164 @@
+
+
+/*****************************************************************************
+*                                                                            *
+*  BestLyrics™ by Kronuz. Site Script File                                   *
+*  Copyright © 2001-2005 by Kronuz.                                          *
+*                                                                            *
+*  This Script belongs to BestLyrics™ distribution 2.7                       *
+*                                                                            *
+*  This software is provided 'as-is', without any express or implied         *
+*  warranty.  In no event will the author be held liable for any damages     *
+*  arising from the use of this software.                                    *
+*                                                                            *
+*  kronuz@hotmail.com                                                        *
+*                                                                            *
+*                                                                            *
+* PLEASE DO NOT MODIFY ANYTHING BELOW THIS LINE, FAILURE TO DO SO MIGHT LEAD *
+* TO UNEXPECTED AND  UNPREDICTABLE  BEHAVIOR OF BESTLYRICS. THE AUTHOR  WILL *
+* NOT BE RESPONSABLE FOR ANY DAMAGES ARISING FROM THE USE OF BESTLYRICS WITH *
+* THIS FILE MODIFIED OR UNMODIFIED BY ANYONE.                                *
+*                                                                            *
+*****************************************************************************/
+
+
+
+
+if(#_pantalla# == @MSG_ABOUT) {
+	if(!#_certified#) #certified# = "(not certified!) ";
+	#return# << About www.pureLYRICS.com:
+www.pureLYRICS.com script v2.7.0 by Kronuz #certified#for:
+#_appname# #_version# (build: #_build#) by Kronuz (Germán Méndez Bravo).
+Copyright © 2001-2005 Kronuz. All rights reserved.
+
+This is a great site containing more than 20,000 lyrics.
+site: http://www.purelyrics.com/
+This script was created by Kronuz.
+	;
+	return(#return#);
+}
+
+#logfile# = #_cachedir#.#_script#.".log";
+save(#logfile#, "");
+
+#time# = clock();
+print("+++\nProcessing...\n");
+
+if(search(#_title#, "#A#(*)#B#", 1?)) #_title# = #A#.#B#;
+
+#ascii_artist# = utf82ascii(#_artist#);
+#ascii_title# = utf82ascii(#_title#);
+#ascii_album# = utf82ascii(#_album#);
+print("Artist:".#ascii_artist#."\n");
+print("Title:".#ascii_title#."\n");
+print("Album:".#ascii_album#."\n");
+
+#insert <localnet.site>
+
+#url# = "http://www.purelyrics.com/index.php?search_artist=".urlencode(#ascii_artist#).
+	"&search_album=".urlencode(#ascii_album#).
+	"&search_title=".urlencode(#ascii_title#).
+	"&search_lyrics=&search_advsubmit2=Search";
+print("GET: ".#url#."...");
+#result# = get(#url#); 
+print("Done!\n");
+#result# = replace(#result#,"\r","", all?);
+
+// Now we need to ckeck if the returned site's content is UTF-8 
+// (if not we translate it to UTF-8 using the current code page)
+if(!search(#result#, "<meta *charset=UTF-8*>", 1?))
+  #result# = ascii2utf8(#result#);
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// We try to find the correct lyrics in the list of lyrics (using string fuzzy-compare function)
+#cnt# = 1;
+while( #seek# = searchI(#result#, "<a href=\"index.php?lyrics=#key#\">#lyrics#</a>", #cnt#++?) ) {
+  print("Lyric: ".#lyrics#." - ");
+  #fuzzy# = fuzzycmp(#lyrics#, #ascii_title#);
+  if(#fuzzy# > .60) {
+    print("(".#fuzzy#.") Using this lyric!\n"); 
+    break; // is it the title on the list at least 60% similar?
+  }
+  print("(".#fuzzy#.") Not the requested lyrics, trying next.\n"); 
+}
+if(!#seek#) {
+  #msg# = "Not Found:";
+  if(!#key#) #msg# .= " key";
+  if(!#result#) #result# = "nothing! (server might be down, try again latter)"; 
+  print("\n".#msg#."\nWeb site returned:\n".#result#); 
+  exit(0); 
+}
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// We Now we've found the proper lyrics on the list, we get the printable version from the server
+#url# = "http://www.purelyrics.com/print.php?lyrics=".urlencode(#key#);
+print("GET: ".#url#."...");
+#result# = get(#url#); 
+print("Done!\n");
+#result# = replace(#result#,"\r","", all?);
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// At this time we can extract the sole lyrics from the result:
+
+if(!#result#) {
+	print("\nThe web site returned nothing! (server might be down, try again latter)"); 
+	exit(0);
+}
+
+// Now we need to ckeck if the returned site's content is UTF-8 
+// (if not we translate it to UTF-8 using the current code page)
+if(!search(#result#, "<meta *charset=UTF-8*>", 1?))
+	#result# = ascii2utf8(#result#);
+
+print("\nWeb site returned:\n".#result#); 
+
+#result# = replace(#result#,"\t"," ", all?);
+#result# = replace(#result#,"  "," ", recursive?);
+#result# = replace(#result#," \n","\n", recursive?);
+#result# = replace(#result#,"\n ","\n", recursive?);
+#result# = replace(#result#,"\n","", all?);
+
+#result# = replaceI(
+	#result#, 
+	"*<body*>", 
+	"", 1);
+
+searchI(#result#, "<b>#artist#<br>#album#<br>#title#</b>", 1);
+#result# = replaceI(
+	#result#, 
+	"<b>*<br>*<br>*</b>", 
+	"",
+	1);
+
+#Afuzzy# = fuzzycmp(#artist#, #_artist#);
+#Tfuzzy# = fuzzycmp(#title#, #_title#);
+if(#Afuzzy# < .30 || #Tfuzzy# < .30) { // just to make sure the lyrics are the correct ones
+  print("The returned lyric is probably not the for the requested song, sorry\n");
+  exit(0);
+}
+
+#result# = replaceI(#result#, "</font>*www.purelyrics.com*", "\n", 1);
+
+#result# = replaceI(#result#,"<br>","<br />", all?);
+#result# = replaceI(#result#,"<br /> ","<br />", recursive?);
+#result# = replaceI(#result#," <br />","<br />", recursive?);
+
+#result# = replaceI(#result#,"<br />","\n", all?);
+#result# = replace(#result#, "<*>", "", recursive?); // we erase any remaining HTML tags
+
+#result# = trim(#result#);
+
+#artist#.="\n";
+#title#.="\n";
+if(#album#) #album#.="\n";
+
+#result# = #artist#.#title#.#album#."\n".#result#;
+save(#_lyrics_filename#, #result#);
+
+#time# = clock() - #time#;
+print("Done! (".time().")\n");
+print("(It took ".#time#." milliseconds to complete)\n");
+
+///////////////////////////////////////////////////// EOF ///////////////////////////////////////////////////////////////
+

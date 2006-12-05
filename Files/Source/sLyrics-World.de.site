@@ -1,0 +1,196 @@
+
+
+/*****************************************************************************
+*                                                                            *
+*  BestLyrics™ by Kronuz. Site Script File                                   *
+*  Copyright © 2001-2005 by Kronuz.                                          *
+*                                                                            *
+*  This Script belongs to BestLyrics™ distribution 2.7                       *
+*                                                                            *
+*  This software is provided 'as-is', without any express or implied         *
+*  warranty.  In no event will the author be held liable for any damages     *
+*  arising from the use of this software.                                    *
+*                                                                            *
+*  kronuz@hotmail.com                                                        *
+*                                                                            *
+*                                                                            *
+* PLEASE DO NOT MODIFY ANYTHING BELOW THIS LINE, FAILURE TO DO SO MIGHT LEAD *
+* TO UNEXPECTED AND  UNPREDICTABLE  BEHAVIOR OF BESTLYRICS. THE AUTHOR  WILL *
+* NOT BE RESPONSABLE FOR ANY DAMAGES ARISING FROM THE USE OF BESTLYRICS WITH *
+* THIS FILE MODIFIED OR UNMODIFIED BY ANYONE.                                *
+*                                                                            *
+*****************************************************************************/
+
+
+
+
+if(#_pantalla# == @MSG_ABOUT) {
+	if(!#_certified#) #certified# = "(not certified!) ";
+	#return# << About www.Lyrics-World.de:
+www.Lyrics-World.de script v2.7.0 by Kronuz #certified#for:
+#_appname# #_version# (build: #_build#) by Kronuz (Germán Méndez Bravo).
+Copyright © 2001-2005 Kronuz. All rights reserved.
+
+This is a great site containing more than 500,000 lyrics.
+site: http://lyrics-world.de/
+This script was created by Kronuz.
+	;
+	return(#return#);
+}
+
+#logfile# = #_cachedir#.#_script#.".log";
+save(#logfile#, ""); 
+
+#time# = clock();
+print("+++\nProcessing...\n");
+
+if(search(#_title#, "#A#(*)#B#", 1?)) #_title# = #A#.#B#;
+
+#ascii_artist# = utf82ascii(#_artist#);
+#ascii_title# = utf82ascii(#_title#);
+#ascii_album# = utf82ascii(#_album#);
+print("Artist:".#ascii_artist#."\n");
+print("Title:".#ascii_title#."\n");
+print("Album:".#ascii_album#."\n");
+
+#insert <localnet.site>
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// First we need the sessionID and the user (a guest), so we ask for the information:
+#url# = "http://lyrics-world.de/";
+
+print("GET: ".#url#."... ");
+#result# = get(#url#);
+print("Done!\n");
+#result# = replace(#result#,"\r","", all?);
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// Checking and extracting the session-id and username:
+searchI(#result#, "sessionid=#sessionid#&user=#user#\"", 1);
+if(!#user# || !#sessionid#) { 
+  if(!#result#) #result# = "nothing! (server might be down, try again latter)";
+  print("\nNo user/sessionid?!\nWeb site returned:\n".#result#); 
+  exit(0); 
+}
+
+#url# = "http://lyrics-world.de/suche.php?sessionid=".#sessionid#."&user=".#user#.
+	"&viewperpage=10&query=".urlencode(#ascii_artist#)."+-+".urlencode(#ascii_title#)."&search=title";
+
+print("GET: ".#url#."... ");
+#result# = get(#url#); 
+print("Done!\n");
+#result# = replace(#result#,"\r","", all?);
+
+// Now we need to ckeck if the returned site's content is UTF-8 
+// (if not we translate it to UTF-8 using the current code page)
+if(!search(#result#, "<meta *charset=UTF-8*>", 1?))
+  #result# = ascii2utf8(#result#);
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// We try to find the correct lyrics in the list of lyrics (using string fuzzy-compare function)
+#cnt# = 1;
+while( #seek# = searchI(#result#, "<a href=\"show.php?sessionid=*&user=*&id=#id#&key=#key#&key2=#key2#\">#lyrics#</a>", #cnt#++?) ) {
+  print("Lyric: ".#lyrics#." - ");
+  if(searchI(#lyrics#, "(Deutsche Übersetzung)", 1?) or searchI(#lyrics#, "(Deutsche Ubersetzung)", 1?)) {
+  	print("German version ignored, trying next.\n"); 
+  } else {
+    #fuzzy# = fuzzycmp(#lyrics#, #ascii_artist#." - ".#ascii_title#);
+    if(#fuzzy# > .60) {
+      print("(".#fuzzy#.") Using this lyric!\n"); 
+      break; // is it the title on the list at least 60% similar?
+    }
+    print("(".#fuzzy#.") Not the requested lyrics, trying next.\n"); 
+  }
+}
+
+if(!#seek#) {
+  #msg# = "Not Found:";
+  if(!#id#) #msg# .= " id";
+  if(!#key#) #msg# .= " key";
+  if(!#key2#)  #msg# .= " key2";
+  if(!#result#) #result# = "nothing! (server might be down, try again latter)"; 
+  print("\n".#msg#."\nWeb site returned:\n".#result#); 
+  exit(0); 
+}
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// We Now we've found the proper lyrics on the list, we get the printable version from the server
+#url# = "http://lyrics-world.de/print.php?sessionid=".#sessionid#."&user=".#user#."&id=".#id#."&key=".#key#."&key2=".#key2#;
+print("GET: ".#url#."... ");
+#result# = get(#url#);
+print("Done!\n");
+#result# = replace(#result#,"\r","", all?);
+
+// Now we need to ckeck if the returned site's content is UTF-8 
+// (if not we translate it to UTF-8 using the current code page)
+if(!search(#result#, "<meta *charset=UTF-8*>", 1?))
+  #result# = ascii2utf8(#result#);
+
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+// At this time we can extract the sole lyrics from the result:
+
+if(!#result#) {
+	print("\nThe web site returned nothing! (server might be down, try again latter)"); 
+	exit(0);
+}
+
+print("\nWeb site returned:\n".#result#); 
+
+#result# = replace(#result#,"\t"," ", all?);
+#result# = replace(#result#,"  "," ", recursive?);
+#result# = replace(#result#," \n","\n", recursive?);
+#result# = replace(#result#,"\n ","\n", recursive?);
+#result# = replace(#result#,"\n","", all?);
+
+#result# = replaceI(
+	#result#, 
+	"*<table><tr><td>", 
+	"", 1);
+
+searchI(#result#, "<font*><em><b>#artist#</b></font></em><br><font*><em><b>#title#</b></em></font><br>", 1);
+#result# = replaceI(
+	#result#, 
+	"*<font*<font*<br>", 
+	"", 
+	1);
+
+if(searchI(#result#, "<font*><em><b>#album#</b></em></font><br>", 1?)) {
+  #result# = replaceI(
+	  #result#,
+	  "*<font*<br>", 
+	  "", 
+	  1?);
+}
+
+#Afuzzy# = fuzzycmp(#artist#, #_artist#);
+#Tfuzzy# = fuzzycmp(#title#, #_title#);
+if(#Afuzzy# < .30 || #Tfuzzy# < .30) { // just to make sure the lyrics are the correct ones
+  print("The returned lyric is probably not the for the requested song, sorry\n");
+  exit(0);
+}
+
+#result# = replaceI(#result#,"*<strong>", "", 1);
+#result# = replaceI(#result#,"</strong>*", "", 1);
+
+#result# = replaceI(#result#,"<br>","<br />", all?);
+#result# = replaceI(#result#,"<br /> ","<br />", recursive?);
+#result# = replaceI(#result#," <br />","<br />", recursive?);
+
+#result# = replaceI(#result#,"<br />","\n", all?);
+#result# = replace(#result#, "<*>", "", recursive?); // we erase any remaining HTML tags
+
+#result# = trim(#result#);
+
+#artist#.="\n";
+#title#.="\n";
+if(#album#) #album#.="\n";
+
+#result# = #artist#.#title#.#album#."\n".#result#;
+save(#_lyrics_filename#, #result#);
+
+#time# = clock() - #time#;
+print("Done! (".time().")\n");
+print("(It took ".#time#." milliseconds to complete)\n");
+
+///////////////////////////////////////////////////// EOF ///////////////////////////////////////////////////////////////
+
