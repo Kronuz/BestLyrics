@@ -2183,7 +2183,7 @@ To all of you, thank you very much.\
 							if(arch != ARCHIVO_INVALIDO) {
 								FileWrite(file_buffer, strlen(file_buffer), arch);
 								FileClose(arch);
-								MessageBox(hwndDlg, taux, _T("Source file succesfully saved as:"), MB_OK);
+								MessageBox(hwndDlg, taux, _T("Source file successfully saved as:"), MB_OK);
 							} else {
 								MessageBox(hwndDlg, _T("The script module can not be saved,\n check the filename and try again."), _T("BestLyrics Warning"), MB_OK | MB_ICONWARNING);
 							}
@@ -2321,7 +2321,7 @@ To all of you, thank you very much.\
 				case IDCANCEL:
 					if(LOWORD(wParam) == IDCANCEL) {
 						if( IsWindowEnabled(GetDlgItem(hwndDlg, IDC_BUTTON_LAN3)) ) {
-							int ret = MessageBox(hwndDlg, _T("You have modified or created a language!\nAre you sure you want to continue and lost the changes?"), _T("BestLyrics Warning"), MB_YESNO | MB_ICONQUESTION | MB_DEFBUTTON1);
+							int ret = MessageBox(hwndDlg, _T("You have modified or created a language!\nAre you sure you want to continue and lose the changes?"), _T("BestLyrics Warning"), MB_YESNO | MB_ICONQUESTION | MB_DEFBUTTON1);
 							if(ret==IDNO) return FALSE;
 						}
 

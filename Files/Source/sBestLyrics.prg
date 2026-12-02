@@ -324,7 +324,7 @@ else if(#_pantalla# == @MSG_WRITECSS) {
 /////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
 // This message is sent after a succesful deletion of the lyrics' file 
 else if(#_pantalla# == @MSG_ERASED) {
-  #tr1# = translate("Lyric succesfully removed from cache!");
+  #tr1# = translate("Lyric successfully removed from cache!");
   #file# = replace(#_filename#, "\\", "\\\\", all?);
   #status_script# <<
 	function r() {

@@ -20,10 +20,10 @@ BestLyrics Winamp Plug-In v2.7 by Kronuz. (kronuz@hotmail.com)
 DESCRIPTION
 
 This program downloads Lyrics from the internet using www.purelyrics.com database
-end keeps them on your computer for offline use and/or fast access.
+and keeps them on your computer for offline use and/or fast access.
 
 BestLyrics it's an Enhanced version of pureLYRICS that implements a better
-patern search and lots of features.
+pattern search and lots of features.
 Now it lets you choose sizes, fonts, colors, and Capitalize, UPPERCASE or 
 lowercase the lyrics and select the language!!
 
@@ -47,11 +47,11 @@ for Winamp 2.x:
 	3. Restart Winamp
 	4. Activate Winamp Minibrowser (Alt+T)
 
-You can configure the BestLyrics plug-in using Ctrl+Shit+B or directly pressing the configuration
+You can configure the BestLyrics plug-in using Ctrl+Shift+B or directly pressing the configuration
 button in the Winamp General Purpose Plug-ins Preferences (Ctrl+P)
 
 If you feel a sudden urge to make me happy you can 
-make a donaion through PayPal to: kronuz@hotmail.com
+make a donation through PayPal to: kronuz@hotmail.com
 
 ------------------------------------------------------------------------------
 F.A.Q.
@@ -105,9 +105,9 @@ Version 2.7
 
 Version 2.6b4
   + Added support for LocalNet search (The old script resulted in slower
-    searches some times)
+    searches sometimes)
   + Improved search engine (now it consistently excludes text inside 
-    parenthesis in the songs' titles; i.e. '(live)' or '(unplugged)')
+    parentheses in the songs' titles; i.e. '(live)' or '(unplugged)')
   + Updated the support for pureLYRICS' server on the script.
   - Corrected an small bug while updating the database from version 2.5
     to v2.6 (All files should now close fine; thanks Raik)
@@ -124,26 +124,26 @@ Version 2.6b2 (Not released)
   - Corrected some scripting bugs.
     
 Version 2.6b
-  + Everything (Almost entirely rewriten)
+  + Everything (Almost entirely rewritten)
   + Added support for scripts. (Complete new system to search for lyrics).
   + Now you can easily change, edit, or add lyrics.
   - Corrected many bugs
 
 Version 2.5b
-  + New languages supported, now it icludes: English, Spanish, French, Swedish
+  + New languages supported, now it includes: English, Spanish, French, Swedish
     Icelandic, Polish, Dutch, Euskara, Portuguese, Hebrew, Italian, Russian and German.
-  + Changed the way special characteres are encoded.
+  + Changed the way special characters are encoded.
   + Added support to a new Lyrics database (http://Lyrics-World.de) +120,000 lyrics!
     You can choose from pureLYRICS and Lyrics-World on the configuration screen.
 
 Version 2.4
-  + New languages supported, now it icludes: English, Spanish, French, Swedish
+  + New languages supported, now it includes: English, Spanish, French, Swedish
     Icelandic, Polish, Dutch, Euskara, Portuguese, Hebrew and Italian.
   + Added support to those changes made by PureLYRICS so this plug-in wouldn't work.
     Now it works again!!
 
 Version 2.3b
-  + New languages supported, now it icludes: English, Spanish, French, Swedish
+  + New languages supported, now it includes: English, Spanish, French, Swedish
     Icelandic, Polish, Dutch, Euskara, Portuguese and Hebrew.
   + Different search engine. It still looks on purelyric's database.
     This definitely makes this plug-in better than pureLYRIC's one!!
@@ -154,7 +154,7 @@ Version 2.2b
 
 Version 2.11
   + Added banner filtering!
-  + Language module added, now it icludes: English, Spanish, French and Swedish
+  + Language module added, now it includes: English, Spanish, French and Swedish
 
 Version 2.1
   + Cosmetic improvements
