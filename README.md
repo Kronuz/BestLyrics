@@ -18,8 +18,8 @@ languages, translated by volunteers credited in the about box.
 
 ## Read more
 
-[BestLyrics](https://kronuz.github.io/projects/early-work/bestlyrics/) on my blog.
+[BestLyrics](https://kronuz.com/projects/early-work/bestlyrics/) on my blog.
 
-Part of my [early work](https://kronuz.github.io/projects/early-work/), the projects from my first website, recovered from an old backup.
+Part of my [early work](https://kronuz.com/projects/early-work/), the projects from my first website, recovered from an old backup.
 
 Released under the MIT license, see `LICENSE`.
