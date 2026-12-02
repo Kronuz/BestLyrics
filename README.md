@@ -6,6 +6,8 @@ A Winamp 2 and 5 plugin that found the lyrics of the song playing, showed them i
 built-in browser, and cached them. It began in 2001 as an improved take on the pureLYRICS
 plugin; 2.8 was its last release, at the end of 2006.
 
+![BestLyrics in Winamp, from my old website](winamp.png)
+
 From version 2.6 it learned lyrics sites from scripts in its own language (`Parser.y`,
 `Lexer.l`, built with flex++ and bison++), matched songs with a fuzzy Ratcliff-Obershelp
 comparison (`rbl.cpp`), compressed certified scripts with Ross Williams' LZRW3-A, and ran a
