@@ -11,7 +11,7 @@ Translator_version = version 1.0
 http://www.purelyrics.com/plugin/en/ = http://www.purelyrics.com/plugin/en/
 
 [Web Pages generator]
-Lyric succesfully removed from cache! = Lyric succesfully removed from cache!
+Lyric successfully removed from cache! = Lyric successfully removed from cache!
 Enhanced by = Enhanced by
 No Internet connection available! = No Internet connection available!
 Performing search... = Performing search...

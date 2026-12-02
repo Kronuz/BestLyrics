@@ -7,7 +7,7 @@ Translator_email = <email removed>
 Translator_version = version 2.6.1
 
 [Web Pages generator]
-Lyric succesfully removed from cache! = Lyric succesfully removed from cache!
+Lyric successfully removed from cache! = Lyric successfully removed from cache!
 Enhanced by = Enhanced by
 No Internet connection available! = No Internet connection available!
 Performing search... = Performing search...

@@ -266,7 +266,7 @@ BEGIN
     BEGIN
         BLOCK "000004b0"
         BEGIN
-            VALUE "Comments", "BestLyrics is a Winamp Plugin to automaticaly search lyrics on the internet and keep them offline for later viewing. BestLyrics is not part of the original distribution of Winamp."
+            VALUE "Comments", "BestLyrics is a Winamp Plugin to automatically search lyrics on the internet and keep them offline for later viewing. BestLyrics is not part of the original distribution of Winamp."
             VALUE "CompanyName", "Kronuz Software"
             VALUE "FileDescription", "BestLyrics Plugin"
             VALUE "FileVersion", "2.8.1"
