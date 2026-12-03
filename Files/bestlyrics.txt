@@ -3,7 +3,7 @@
   *                       http://BestLyrics.sf.net/                         *
   ***************************************************************************
 
-BestLyrics Winamp Plug-In v2.7 by Kronuz. (kronuz@hotmail.com)
+BestLyrics Winamp Plug-In v2.7 by Kronuz. (german.mb@gmail.com)
 ------------------------------------------------------------------------------
 
                     HELP WANTED TO TRANSLATE BESTLYRICS
@@ -11,7 +11,7 @@ BestLyrics Winamp Plug-In v2.7 by Kronuz. (kronuz@hotmail.com)
 
   If you want to help translating BestLyrics, please translate the plain 
   text file 'English.txt' installed with BestLyrics on the cache directory
-  and send it to kronuz@hotmail.com.  The part you need to translate  
+  and send it to german.mb@gmail.com.  The part you need to translate  
   is the one next to the '=' (equal) symbol.
 
   Thanks for your support.
@@ -51,7 +51,7 @@ You can configure the BestLyrics plug-in using Ctrl+Shift+B or directly pressing
 button in the Winamp General Purpose Plug-ins Preferences (Ctrl+P)
 
 If you feel a sudden urge to make me happy you can 
-make a donation through PayPal to: kronuz@hotmail.com
+make a donation through PayPal to: german.mb@gmail.com
 
 ------------------------------------------------------------------------------
 F.A.Q.
@@ -62,7 +62,7 @@ Q. When will the next release of Bestlyrics be out?
 A. Who knows. Maybe tomorrow, maybe never. Help the developer by donating some money. :P
 
 Q. How can I contact the developer?
-A. Use this email: kronuz@hotmail.com, and use the word BestLyrics somewhere in the subject.
+A. Use this email: german.mb@gmail.com, and use the word BestLyrics somewhere in the subject.
 
 Q. The plug-in shows, but it doesn't find an Internet connection.
 A. 	1) Activate a different Internet connection type at the Winamp preferences.
