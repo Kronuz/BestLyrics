@@ -1259,14 +1259,14 @@ symbol* inter_parser::save(symbol *sfile, symbol *sstr)
 	
 	if(share == true) {
 		if( !_stricmp(M_VALUE(sfile) + strlen(M_VALUE(sfile)) - 5, ".html") )
-			FilePrint(arch,"<center><a style=\"font-size: 10px\" href=\"mailto:kronuz@hotmail.com\">Please help to make BestLyrics better,<br />share your scripts and language modules</a></center><p />\r\n");
+			FilePrint(arch,"<center><a style=\"font-size: 10px\" href=\"mailto:german.mb@gmail.com\">Please help to make BestLyrics better,<br />share your scripts and language modules</a></center><p />\r\n");
 	}
 #endif
 	FileWrite(M_VALUE(stmp), stmp->m_len, arch);
 #ifdef SHARING
 	if(share == true) {
 		if( !_stricmp(M_VALUE(sfile) + strlen(M_VALUE(sfile)) - 5, ".html") )
-			FilePrint(arch,"<!--\r\n--><p /><center><a  style=\"font-size: 10px\" href=\"mailto:kronuz@hotmail.com\">Please help to make BestLyrics better,<br />share your scripts and language modules</a></center>\r\n");
+			FilePrint(arch,"<!--\r\n--><p /><center><a  style=\"font-size: 10px\" href=\"mailto:german.mb@gmail.com\">Please help to make BestLyrics better,<br />share your scripts and language modules</a></center>\r\n");
 	}
 #endif
 	FileClose(arch);

@@ -11,7 +11,7 @@
 *  warranty.  In no event will the author be held liable for any damages     *
 *  arising from the use of this software.                                    *
 *                                                                            *
-*  kronuz@hotmail.com                                                        *
+*  german.mb@gmail.com                                                       *
 *                                                                            *
 *                                                                            *
 * PLEASE DO NOT MODIFY ANYTHING BELOW THIS LINE, FAILURE TO DO SO MIGHT LEAD *
@@ -205,7 +205,7 @@ else if(#_pantalla# == @MSG_NOTADDED) #msgrq# = "'@MSG_NOTADDED'";
 else if(#_pantalla# == @MSG_ABOUT) #msgrq# = "'@MSG_ABOUT'";
 else if(#_pantalla# == @MSG_WRITECSS) #msgrq# = "'@MSG_WRITECSS'";
 else if(#_pantalla# == @MSG_UPDATE) #msgrq# = "'@MSG_UPDATE'";
-else { #msgrq# = "UNKNOWN MESSAGE (Please report to 'kronuz@hotmail.com')"; #unknown# = true; }
+else { #msgrq# = "UNKNOWN MESSAGE (Please report to 'german.mb@gmail.com')"; #unknown# = true; }
 
 if(#_pantalla# == @MSG_ABOUT) {
 	if(!#_certified#) #certified# = "(not certified!) ";
@@ -219,7 +219,7 @@ time and resources I've expended developing and supporting it, I do
 accept and appreciate monetary donations.
 
 If you wish to make a donation, please contact Kronuz at 
-kronuz@hotmail.com.
+german.mb@gmail.com.
  
 I THANK you for your support !!  
 I think we all agree that a project like BestLyrics requires a lot of work, 

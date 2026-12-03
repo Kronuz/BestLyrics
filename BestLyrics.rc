@@ -149,7 +149,7 @@ BEGIN
                     WS_VISIBLE
     EDITTEXT        IDC_SCCOLOR,170,216,46,12,ES_AUTOHSCROLL | NOT 
                     WS_VISIBLE
-    CTEXT           "If you create a new language module or a new script, please send it to kronuz@hotmail.com to receive your certified version!\nHelp BestLyrics to be better, thank you.\n(All submitted modules and scripts become sole property of the community)",
+    CTEXT           "If you create a new language module or a new script, please send it to german.mb@gmail.com to receive your certified version!\nHelp BestLyrics to be better, thank you.\n(All submitted modules and scripts become sole property of the community)",
                     IDC_STATIC_LAN8,28,219,252,35,NOT WS_VISIBLE
     GROUPBOX        "Languages",IDC_STATIC_LAN1,17,37,271,217,NOT WS_VISIBLE
     LTEXT           "Version:",IDC_STATIC_LAN9,62,149,26,8,NOT WS_VISIBLE
